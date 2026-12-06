@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "TPE 331 Consulting | Turboprop Engine Technical Expertise",
+      "hasCanvas": false,
+      "bodyTextLen": 4682,
+      "bodyTextHash": "839c6769efdbe9ed63d45521a63bbdc825346ad0af7f3986e032f9c95edf98c6",
+      "bodyTextPrefix": "Skip to content Sebastian, Florida, USA support@tpe331consulting",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "TPE 331 Consulting | Turboprop Engine Technical Expertise",
+      "hasCanvas": false,
+      "bodyTextLen": 4615,
+      "bodyTextHash": "fe2cbc8f0590e0c39e9b50eafd1e545ea93938f4ca4880f136c57840d6be4898",
+      "bodyTextPrefix": "Skip to content Sebastian, Florida, USA support@tpe331consulting",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
